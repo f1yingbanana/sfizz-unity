@@ -53,7 +53,7 @@ public class MusicController : MonoBehaviour {
   public string sfzPath;
   
   private void Start() {
-    player.Sfizz.Load(sfzPath);
+    player.Sfizz.LoadFile(sfzPath);
   }
   
   private void Update() {
@@ -78,7 +78,7 @@ At a high level, the **sfizz** engine tracks audio events - when a note has star
 Use the [StreamingAssets folder](https://docs.unity3d.com/Manual/StreamingAssets.html). Put your sfz file in `Assets/StreamingAssets/.../instrument.sfz`. In your controller script, pass in a global path.
 ```
 string path = Path.GetFullPath(Path.Combine(Application.streamingAssetsPath, ".../instrument.sfz"));
-sfizzPlayer.Sfizz.Load(path);
+sfizzPlayer.Sfizz.LoadFile(path);
 ```
 
 #### My sfz files are downloaded
